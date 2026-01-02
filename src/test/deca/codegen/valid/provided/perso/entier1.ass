@@ -1,0 +1,24 @@
+	TSTO #1
+	BOV stack_overflow_error
+	ADDSP #4
+; start main program
+Tables.DES.Methodes:
+; Main program
+; Beginning of main instructions:
+	LOAD #1, R3
+	STORE R3, 3(GB)
+	LOAD 3(GB), R1
+	WINT
+	LOAD 3(GB), R3
+	ADD #1, R3
+	STORE R3, 3(GB)
+	LOAD 3(GB), R1
+	WINT
+	HALT
+code.Object.equals:
+	HALT
+; end main program
+stack_overflow_error:
+	WSTR "Error: Stack Overflow"
+	WNL
+	ERROR
